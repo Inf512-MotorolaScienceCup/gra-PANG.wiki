@@ -11,7 +11,7 @@
 
 ### Środowisko
 
-Wybraliśmy język c++, gdyż był większości nam najlepiej znany oraz łatwo w nim znaleźć materiały edukacyjne w razie problemów w trakcie prac. Prace prowadziliśmy w Visual Studio 2022, a jako domyślną platformę naszej aplikacji wybraliśmy system Windows 10. Do zbudowania projektu potrzebny jest kompilator c++ np. Microsoft Visual C++. Oprócz kompilatora potrzebny jest również program CMake. Aby upewnić się, że program CMake jest zainstalowany należy wykonać w termnalu polecenie "cmake --version". Jeśli polecenie nie zostanie znalezione należy zmienić zmienne środowiskowe i do zmiennej PATH dodać ścieżkę do pliku cmake.exe. Do budowania projektu stworzyliśmy plik "build.bat", który automatycznie wywołuje odpowiednie komendy i tworzy odpowiednie pliki w katalogu build.
+Wybraliśmy język c++, gdyż był większości nam najlepiej znany oraz łatwo w nim znaleźć materiały edukacyjne w razie problemów w trakcie prac. Prace prowadziliśmy w Visual Studio 2022, a jako domyślną platformę naszej aplikacji wybraliśmy system Windows 10.
 
 ---
 
@@ -30,11 +30,17 @@ Zdecydowaliśmy się na zastosowanie biblioteki c++ o nazwie „raylib” (oficj
 W głównym katalogu gry znajdują się
 ```sh
 │
-┣━ 📁 raylib - katalog z plikami zastosowanej biblioteki.
-┣━ 📁 Pang - katalog z grafikami, dźwiękami zastosowanymi w grze oraz z pliki z programem samej gry.
+┣━ 📁 Ready - katalog z gotową grą
 │   ┣━ 📁 saves - katalog z zapisami rozgrywek gracza
-│   ┣━ 📁 res - grafiki i dźwięki
-│   ┗━ 📁 Debug - ???
-┣━ 📁 Debug - plik wykonywalny
-┗━ 📄 CMakeLists.txt - plik do budowania programu
+|   ┣━ 📁 res - grafiki i dźwięki
+|   ┣━ 📄 Pang.exe - plik wykonywalny gry
+|   ┗━ 📄 tests.bat - plik do wykonywania testów automatycznych
+|
+┣━ 📁 raylib - katalog z plikami zastosowanej biblioteki.
+┣━ 📁 Pang - katalog z grafikami i dźwiękami zastosowanymi w grze.
+│   ┗━ 📁 res - grafiki i dźwięki
+│    
+┣━ 📄 CMakeLists.txt - plik do budowania programu
+┗━ 📄 build.bat - plik do budowania projektu przy pomocy CMake
+
 ```
