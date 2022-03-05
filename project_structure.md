@@ -11,7 +11,7 @@
 
 ### Środowisko
 
-Wybraliśmy język c++, gdyż był większości nam najlepiej znany oraz łatwo w nim znaleźć materiały edukacyjne w razie problemów w trakcie prac. Prace prowadziliśmy w Visual Studio 2022, a jako domyślną platformę naszej aplikacji wybraliśmy system Windows 10. Do zbudowania projektu potrzebny jest kompilator c++ np. Microsoft Visual C++.
+Wybraliśmy język c++, gdyż był większości nam najlepiej znany oraz łatwo w nim znaleźć materiały edukacyjne w razie problemów w trakcie prac. Prace prowadziliśmy w Visual Studio 2022, a jako domyślną platformę naszej aplikacji wybraliśmy system Windows 10. Do zbudowania projektu potrzebny jest kompilator c++ np. Microsoft Visual C++. Oprócz kompilatora potrzebny jest również program CMake. Aby upewnić się, że program CMake jest zainstalowany należy wykonać w termnalu polecenie "cmake --version". Jeśli polecenie nie zostanie znalezione należy zmienić zmienne środowiskowe i do zmiennej PATH dodać ścieżkę do pliku cmake.exe. Do budowania projektu stworzyliśmy plik "build.bat", który automatycznie wywołuje odpowiednie komendy i tworzy odpowiednie pliki w katalogu build.
 
 ---
 
