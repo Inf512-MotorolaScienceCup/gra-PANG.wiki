@@ -33,12 +33,12 @@ W głównym katalogu gry znajdują się
 │
 ┣━ 📁 Ready - katalog z gotową grą
 │   ┣━ 📁 saves - katalog z zapisami rozgrywek gracza
-|   ┣━ 📁 res - grafiki i dźwięki
-|   ┣━ 📄 Pang.exe - plik wykonywalny gry
-|   ┗━ 📄 tests.bat - plik do wykonywania testów automatycznych
-|
+│   ┣━ 📁 res - grafiki i dźwięki
+│   ┣━ 📄 Pang.exe - plik wykonywalny gry
+│   ┗━ 📄 tests.bat - plik do wykonywania testów automatycznych
+│
 ┣━ 📁 raylib - katalog z plikami zastosowanej biblioteki.
-┣━ 📁 Pang - katalog z grafikami i dźwiękami zastosowanymi w grze.
+┣━ 📁 Pang - katalog z grafikami i dźwiękami zastosowanymi w grze
 │   ┗━ 📁 res - grafiki i dźwięki
 │    
 ┣━ 📄 CMakeLists.txt - plik do budowania programu
