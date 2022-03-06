@@ -11,7 +11,8 @@
 
 ### Środowisko
 
-Wybraliśmy język c++, gdyż był większości nam najlepiej znany oraz łatwo w nim znaleźć materiały edukacyjne w razie problemów w trakcie prac. Prace prowadziliśmy w Visual Studio 2022, a jako domyślną platformę naszej aplikacji wybraliśmy system Windows 10.
+Wybraliśmy język c++, gdyż był większości nam najlepiej znany oraz łatwo w nim znaleźć materiały edukacyjne w razie problemów w trakcie prac. Prace prowadziliśmy w Visual Studio 2022, a jako domyślną platformę naszej aplikacji wybraliśmy system Windows 10. Warto wiedzieć, że do poprawnego działania programu potrzebne jest OpenGL (zainstalowane domyślnie z większością systemów) a jeśli chce się zbudować projekt to potrzebny jest także 32 bitowy kompilator języka C++ oraz CMake.
+Przy pierwszym uruchomieni programu może ukazać się okno "System Windows chronił ten komputer", należy wtedu wejść w opcje "więcej informacji" i wybrać opcję "Uruchom mimo to mimo to".
 
 ---
 
